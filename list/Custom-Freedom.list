@@ -1,6 +1,18 @@
 # 支持DOMAIN-SUFFIX和DOMAIN，不支持DOMAIN-KEYWORD
 
+# Ookla
 DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,vyvebroadband.net
+DOMAIN-SUFFIX,eaglecable.net
+DOMAIN-SUFFIX,mtc4me.com
+DOMAIN-SUFFIX,tctelco.net
+DOMAIN-SUFFIX,highlinefast.com
+DOMAIN-SUFFIX,chisholmbb.com
+DOMAIN-SUFFIX,from-ks.com
+DOMAIN-SUFFIX,homecomminc.com
+DOMAIN-SUFFIX,fhsu.edu
+DOMAIN-SUFFIX,ideatek.com
+
 DOMAIN-SUFFIX,duolingo.com
 DOMAIN-SUFFIX,textnow.com
 DOMAIN-SUFFIX,optimizely.com
