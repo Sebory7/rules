@@ -24,6 +24,7 @@ DOMAIN,login.ijinshan.com
 DOMAIN,antping.com
 DOMAIN-SUFFIX,speedtest.cn
 DOMAIN-SUFFIX,bytecdntp.com
+DOMAIN,pan.baidu.com
 
 # 小鹅通
 DOMAIN-SUFFIX,xiaoeknow.com
